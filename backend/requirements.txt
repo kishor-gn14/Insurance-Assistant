@@ -1,0 +1,33 @@
+# API framework
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+
+# LangChain + LangGraph (agentic workflow)
+langchain==0.2.6
+langgraph==0.1.9
+langchain-community==0.2.6
+langchain-groq==0.1.6
+langchain-core==0.2.10
+
+# LLM provider — Groq (free tier, llama3)
+groq==0.9.0
+
+# Local embedding + reranking models (HuggingFace, no API key)
+sentence-transformers==3.0.1
+torch==2.3.1          # CPU-only; remove and install GPU build if you have CUDA
+transformers==4.42.3
+
+# Vector store (local, no server needed)
+faiss-cpu==1.8.0
+
+# Sparse retrieval
+rank-bm25==0.2.2
+
+# Database
+asyncpg==0.29.0
+sqlalchemy==2.0.31    # for schema definition / migrations if needed
+
+# Utilities
+python-dotenv==1.0.1
+pydantic==2.7.4
+numpy==1.26.4
